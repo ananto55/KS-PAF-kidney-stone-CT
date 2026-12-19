@@ -1,0 +1,4 @@
+Resampling_unit,Units,AUC,AUC_CI,AUC_CI_width,Macro_F1,Macro_F1_CI,Macro_F1_CI_width
+Image (naive),4130,0.769,"[0.749, 0.788]",0.0388,0.3279,"[0.315, 0.343]",0.0283
+Scan-run acquisition,63,0.769,"[0.641, 0.869]",0.2279,0.3279,"[0.246, 0.420]",0.1733
+Audit-merged cluster,58,0.769,"[0.634, 0.874]",0.2398,0.3279,"[0.239, 0.425]",0.1856

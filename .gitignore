@@ -1,0 +1,5 @@
+outputs_v23/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.pth

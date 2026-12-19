@@ -1,0 +1,5 @@
+Method,n,dx_mean,dx_sd,dy_mean,dy_sd,median_dist,t_dx,t_dy
+"Grad-CAM++ deep, aligned (v2.3)",84,6.222,23.036,4.467,15.738,26.019,2.475,2.601
+"Grad-CAM++ deep, bilinear (v2.2)",84,14.028,23.037,12.066,15.803,32.214,5.581,6.998
+"Grad-CAM++ shallow, aligned (v2.3)",84,-9.65,104.716,17.305,49.185,78.243,0.845,3.225
+Random baseline,84,26.066,137.021,-43.835,113.476,166.969,1.743,3.54

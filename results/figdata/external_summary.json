@@ -1,0 +1,6 @@
+{
+  "threshold_mean_ensemble": 0.551,
+  "threshold_slice_ensemble": 0.6226666666666667,
+  "ext_slice_auc": 0.7690095142128008,
+  "ext_acq_n": "38 Stone / 25 Normal"
+}

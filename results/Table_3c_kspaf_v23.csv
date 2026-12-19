@@ -1,0 +1,11 @@
+Quantity,Value
+Cross-patient exact (MD5) pairs,154
+"Cross-patient near-duplicate pairs (pHash+SSIM, not MD5)",191
+Images excluded for label conflict,97
+Patients in a multi-patient cluster,47
+Multi-patient clusters,19
+Clusters (MD5 only),185
+Clusters (MD5 + pHash/SSIM),172
+Patients dropped in the deduplicated analysis,11
+Analysis cohort: images,3267
+Analysis cohort: patients,200

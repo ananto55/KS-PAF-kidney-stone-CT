@@ -1,0 +1,7 @@
+Metric,Value,95 % CI
+"Sensitivity, uncertain counted as negative",28/30 = 0.933,"[0.787, 0.982]"
+"Sensitivity, confident calls only",28/28 = 1.000,-
+Specificity,29/30 = 0.967,"[0.833, 0.994]"
+Precision,28/29 = 0.966,-
+Accuracy,57/60 = 0.950,-
+Cohen's kappa,0.900,-

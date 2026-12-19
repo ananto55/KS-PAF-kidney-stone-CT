@@ -1,0 +1,3 @@
+Training_set,Train_patients,Train_images,Duplicated_in_test,Slice_AUC,Slice_Macro_F1,Slice_logloss,Patient_AUC,Patient_Macro_F1,Patient_Macro_F1_CI
+Clean training set,126,1815,0,0.9983,0.9854,0.0651,1.0,1.0,"[1.000, 1.000]"
+Contaminated training set,126,1931,128,0.9946,0.9771,0.0915,1.0,1.0,"[1.000, 1.000]"

@@ -1,0 +1,4 @@
+Held_out,Patients,Images,Slice_AUC,Patient_AUC,AUC_CI,Patient_Macro_F1,Macro_F1_CI,Errors,Brier_raw,Brier_cal,ECE_cal,T,T_not_identifiable
+Faruq Medical City,64,440,0.9964,1.0,"[1.000, 1.000]",0.9528,"[0.889, 1.000]",3,0.0423,0.0423,0.0831,1.0,True
+Mercy Medical City,29,849,0.9969,1.0,"[1.000, 1.000]",1.0,"[1.000, 1.000]",0,0.0114,0.0114,0.062,1.0,True
+Rania Hospital,107,1978,0.9758,0.9865,"[0.957, 1.000]",0.9529,"[0.908, 0.990]",5,0.0370,0.0370,0.0748,1.0,True

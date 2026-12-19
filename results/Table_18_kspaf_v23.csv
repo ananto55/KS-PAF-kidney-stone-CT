@@ -1,0 +1,15 @@
+Analysis,Level,Metric,Value,Interval
+5-fold CV x 3 seeds,Slice,Macro-F1,0.9679,-
+"5-fold CV x 3 seeds, pooled OOF",Patient,"Macro-F1 (mean rule, pre-specified)",0.9900,SD over seeds 0.0087
+"5-fold CV x 3 seeds, pooled OOF",Patient,ROC-AUC (mean rule),0.9996,-
+"Calibration, pooled OOF",Patient,"Brier / ECE, raw (temperature not identifiable)",0.0118 / 0.0519,"T = 1 in 15/15 folds, see Table 11"
+Cross-fitted MIL,Patient,Best aggregator Macro-F1,0.9548,see Table 14
+MIL attention vs annotated stone slices,Slice,Gated-ABMIL rank-AUC (chance 0.5),0.442,see Table 14b
+"Explainability, OOF test slices",Slice,"Pointing game @10 px, deep",0.309 aligned vs 0.202 v2.2,-
+Leave-one-hospital-out,Patient,"Macro-F1, mean over sites",0.9686,see Table 16
+Caskurlu et al. 2026,Patient,Macro-F1,0.9257,not reported
+"External, Islam 2022 axial set",Slice,"ROC-AUC, ensemble (4130 slices)",0.7690,"acquisition bootstrap [0.641, 0.869]; see Table 20b"
+"External, Islam 2022 axial set",Slice,"ROC-AUC, mean (SD) over seeds",0.7674 (SD 0.0062),Table 20
+"External, Islam 2022 axial set",Acquisition (38 Stone / 25 Normal),"ROC-AUC / Macro-F1, mean rule",0.8011 / 0.4185,"AUC [0.670, 0.904]; size-matched AUC 0.685 [0.610, 0.756]"
+External grouping computed here vs Uçar 2026 file,Image,ARI,0.9999,Table 19b
+"Ablation and baselines, 3 seeds",Patient,"Arms differing from KS-PAF-Net (McNemar, Holm)",3 of 9 arms in at least one seed,see Table 17c

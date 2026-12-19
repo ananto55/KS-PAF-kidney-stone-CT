@@ -1,0 +1,9 @@
+Metric,Value,Note
+Images assessed by the second rater,30,
+Correct against dataset labels,30/30,
+Agreement on shared stone images,20/20,
+Matched box pairs,26,
+"Median centre displacement, px",1.54,max 4.6
+"Median centre displacement, % width",0.148,
+Median intersection over union,0.676,
+Centres within 10 px,100 %,

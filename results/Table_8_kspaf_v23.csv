@@ -1,0 +1,3 @@
+Level,Metric,Mean_over_seeds,SD_over_seeds,Mean_over_folds_and_seeds,SD_over_folds
+Slice,AUC,0.9932,0.0019,0.9932,0.006
+Slice,Macro_F1,0.9679,0.0065,0.9679,0.0182

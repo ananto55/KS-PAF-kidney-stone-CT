@@ -1,0 +1,11 @@
+Quantity,Value
+Candidate pairs (pHash Hamming <= 6 or MD5-identical),58634
+"  within one acquisition (adjacent slices, expected)",55757
+"  across acquisitions, screened with SSIM (Hamming <= 6)",2877
+"Confirmed duplicates across acquisitions, same class",107
+Confirmed duplicates across classes (Stone vs Normal: label conflicts),0
+  of which MD5-identical,0
+Images in label-conflict pairs,0
+Acquisitions linked to another acquisition,8
+Resampling clusters after merging (Stone),33
+Resampling clusters after merging (Normal),25

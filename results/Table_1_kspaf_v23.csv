@@ -1,0 +1,9 @@
+Integrity check,Observed,Reference
+Total images,3364,"3,364"
+Total patients,201,201
+Stone images,1577,"1,577"
+Non-Stone images,1787,"1,787"
+Filenames failing regex parse,0,0
+Folder / filename label mismatches,0,0
+Duplicate filenames,0,0
+Patients with slices in both classes,0,0

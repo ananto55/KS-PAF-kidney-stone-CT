@@ -1,0 +1,7 @@
+File_A,File_B,Patient_A,Patient_B,Label_A,Label_B,ham,ssim,md5_equal,kind
+P087_ME_M_S_I12.jpg,P070_ME_M_NS_I19.jpg,P087,P070,Stone,Non-Stone,0,1.0,True,exact (MD5)
+P088_ME_M_S_I28.jpg,P066_ME_M_NS_I12.jpg,P088,P066,Stone,Non-Stone,0,1.0,True,exact (MD5)
+P045_FA_M_S_I01.jpg,P052_FA_M_S_I02.jpg,P045,P052,Stone,Stone,0,1.0,True,exact (MD5)
+P090_ME_F_S_I07.jpg,P094_ME_F_S_I02.jpg,P090,P094,Stone,Stone,0,1.0,True,exact (MD5)
+P091_ME_F_S_I22.jpg,P092_ME_F_S_I25.jpg,P091,P092,Stone,Stone,2,0.9505636116690751,False,near (pHash+SSIM)
+P044_FA_M_S_I01.jpg,P051_FA_M_S_I01.jpg,P044,P051,Stone,Stone,2,0.9513129746286894,False,near (pHash+SSIM)

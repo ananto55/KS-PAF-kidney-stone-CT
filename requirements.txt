@@ -1,0 +1,14 @@
+# Paper runs: Kaggle, Python 3.13, one T4 GPU (CUDA 13.0)
+torch==2.11.0
+torchvision
+timm==1.0.30
+numpy
+pandas
+scipy
+scikit-learn
+scikit-image
+matplotlib
+pillow
+tqdm
+# only for figures/schematics
+cairosvg

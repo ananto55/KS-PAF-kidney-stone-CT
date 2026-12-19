@@ -1,0 +1,81 @@
+SECOND RATER — kidney stone annotation
+=======================================
+
+Thank you for helping. This takes about 15 minutes.
+
+Your annotations will be compared with a first rater's to measure agreement.
+Please do NOT discuss any image with the first rater until you have finished.
+
+
+WHAT YOU ARE LOOKING FOR
+-------------------------
+A kidney stone on an axial CT slice appears as:
+
+  * a VERY BRIGHT WHITE spot, close to the brightness of bone
+  * SMALL, roughly 5 to 30 pixels across
+  * INSIDE a kidney, not elsewhere
+  * with SHARP edges, not a diffuse blur
+
+Where to look, in order:
+  1. find the spine, the bright bone at the lower middle of the image
+  2. either side of it sit two bean-shaped organs, the kidneys
+  3. look ONLY inside those two organs
+
+See example_stone_full.png and example_stone_zoom.png in this folder.
+The red box marks a real stone.
+
+
+WHAT IS NOT A STONE
+--------------------
+  spine, lower middle, always present and large
+  ribs, at the outer edge of the body
+  small bright dots near the skin, calcifications or markers, far outside the kidney
+  a bright line beside the aorta in the middle, a calcified vessel
+  black areas, bowel gas
+  a bright curved line below the body, the CT table
+
+Quick test: is it INSIDE a kidney, is it SMALL, does it have SHARP edges?
+Three times yes means it is a stone.
+
+
+IMPORTANT
+---------
+  * Not every image contains a stone. Some do, some do not.
+    Do not assume anything from the filename; they are anonymised.
+  * If you cannot see a stone, that is a valid and useful answer.
+
+
+HOW TO DO IT
+------------
+  1. open makesense.ai in a browser, click Get Started
+  2. drag in all 30 images from this folder, R001.jpg to R030.jpg
+  3. choose Object Detection
+  4. create two labels, spelled exactly:   Stone    Uncertain
+     (capital first letter, to match the first rater)
+  5. for each image:
+       stone clearly visible  -> draw a TIGHT box around it, label "Stone"
+       something suspicious but you are unsure -> box it, label "Uncertain"
+       nothing visible -> draw NOTHING, move on
+  6. draw a SEPARATE box for each stone if there is more than one
+  7. do NOT enlarge boxes for safety; tight is correct
+  8. export every 10 images: Actions -> Export Annotations -> Single CSV file
+     makesense.ai does not autosave, a closed tab loses everything
+
+  9. fill in answer_sheet.csv, one row per image, in the your_call column:
+         STONE      you drew at least one Stone box
+         NO_STONE   you saw nothing and drew nothing
+         UNCERTAIN  you drew a box but were not confident
+
+     Note: NO_STONE means "I could not see a stone". It is your judgement,
+     not the true label of the image. Many images have no stone; saying so
+     is a correct and useful answer.
+
+     The notes column is optional. Use it only for:
+         2 stones        more than one stone in the image
+         faint, maybe    almost visible, not certain
+         poor quality    kidneys hard to see
+
+ 10. send back the exported CSV and the completed answer_sheet.csv
+
+
+Please do not open any file whose name contains KEY.

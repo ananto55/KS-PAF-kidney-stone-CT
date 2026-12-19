@@ -1,0 +1,16 @@
+seed,fold,Source,Best_epoch,Val_AUC,Test_AUC_now,Test_AUC_cached,Max_abs_diff,Mean_abs_diff,Pearson,Same_decision_at_0_5,Minutes
+0,0,kept checkpoint,6,0.99989,0.98354,0.98354,0.0,0.0,1.0,1.0,0.4
+0,1,kept checkpoint,28,1.0,0.99438,0.99438,0.0,0.0,1.0,1.0,0.3
+0,2,kept checkpoint,17,1.0,0.99524,0.99524,0.0,0.0,1.0,1.0,0.3
+0,3,kept checkpoint,13,0.99708,0.99747,0.99747,0.0,0.0,1.0,1.0,0.4
+0,4,kept checkpoint,18,0.99996,0.99795,0.99795,0.0,0.0,1.0,1.0,0.3
+1,0,"retrained (same seed, folds, code)",23,1.0,0.99707,0.99707,0.0,0.0,1.0,1.0,11.7
+1,1,"retrained (same seed, folds, code)",37,0.99995,0.99861,0.99861,0.0,0.0,1.0,1.0,15.6
+1,2,"retrained (same seed, folds, code)",19,0.99792,0.99781,0.99781,0.0,0.0,1.0,1.0,9.3
+1,3,"retrained (same seed, folds, code)",12,0.99867,0.98747,0.98747,0.0,0.0,1.0,1.0,7.9
+1,4,"retrained (same seed, folds, code)",48,0.99347,0.99339,0.99339,0.0,0.0,1.0,1.0,18.6
+2,0,"retrained (same seed, folds, code)",9,0.99812,0.99743,0.99743,0.0,0.0,1.0,1.0,6.9
+2,1,"retrained (same seed, folds, code)",56,1.0,0.97775,0.97775,0.0,0.0,1.0,1.0,19.4
+2,2,"retrained (same seed, folds, code)",11,0.99409,0.99184,0.99184,0.0,0.0,1.0,1.0,7.3
+2,3,"retrained (same seed, folds, code)",21,0.99311,0.99352,0.99352,0.0,0.0,1.0,1.0,10.1
+2,4,"retrained (same seed, folds, code)",33,0.99994,0.99509,0.99509,0.0,0.0,1.0,1.0,14.0

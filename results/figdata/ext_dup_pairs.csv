@@ -1,0 +1,9 @@
+File_A,File_B,Acq_A,Acq_B,Class_A,Class_B,ham,ssim,md5_equal,cross_class
+Stone- (320).jpg,Stone- (494).jpg,S037,S039,Stone,Stone,4,0.9502911473953892,False,False
+Stone- (312).jpg,Stone- (484).jpg,S037,S039,Stone,Stone,2,0.9506927670062851,False,False
+Stone- (315).jpg,Stone- (489).jpg,S037,S039,Stone,Stone,4,0.9509350890340804,False,False
+Stone- (316).jpg,Stone- (490).jpg,S037,S039,Stone,Stone,4,0.9510254540263468,False,False
+Stone- (37).jpg,Stone- (242).jpg,S027,S034,Stone,Stone,2,0.9510512124876738,False,False
+Stone- (313).jpg,Stone- (487).jpg,S037,S039,Stone,Stone,4,0.9512398492093048,False,False
+Stone- (314).jpg,Stone- (488).jpg,S037,S039,Stone,Stone,4,0.9514678972462006,False,False
+Stone- (310).jpg,Stone- (482).jpg,S037,S039,Stone,Stone,2,0.9515098785567555,False,False

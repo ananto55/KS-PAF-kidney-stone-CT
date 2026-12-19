@@ -1,0 +1,13 @@
+Hamming <=,Scope,Pairs,MD5-identical,SSIM >= 0.90,SSIM >= 0.95,SSIM >= 0.98
+0,cross-patient,258,154,236,214,186
+0,within-patient,858,15,757,662,452
+2,cross-patient,730,154,473,308,211
+2,within-patient,3754,15,2482,1741,898
+4,cross-patient,1986,154,598,334,214
+4,within-patient,7804,15,3628,2148,990
+6,cross-patient,6022,154,657,345,215
+6,within-patient,12909,15,4280,2291,1014
+8,cross-patient,17702,154,676,345,215
+8,within-patient,18342,15,4597,2329,1016
+10,cross-patient,51229,154,682,345,215
+10,within-patient,23557,15,4704,2337,1017

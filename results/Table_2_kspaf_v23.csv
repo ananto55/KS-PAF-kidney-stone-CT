@@ -1,0 +1,5 @@
+Site,Code,Patients,Stone_patients,Images,Stone_images,Slices_per_patient,SD
+Faruq Medical City,FA,65,29,448,146,6.9,6.7
+Mercy Medical City,ME,29,14,938,461,32.3,12.3
+Rania Hospital,RA,107,61,1978,970,18.5,13.9
+All sites,-,201,104,3364,1577,16.7,14.4

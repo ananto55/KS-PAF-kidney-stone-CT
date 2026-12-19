@@ -1,0 +1,14 @@
+Property,Value
+Images in annotation pool,93.0
+Images with at least one stone box,87.0
+Images whose only box was judged not a stone,2.0
+Images marked 'uncertain',2.0
+Usable stone boxes,114.0
+Boxes excluded as degenerate,2.0
+Images never presented,2.0
+Images with 1 box,67.0
+Images with 2 boxes,14.0
+Images with 3 or more boxes,6.0
+"Median box width, px",18.0
+"Median box height, px",17.0
+"Median box width, % of image",1.74
